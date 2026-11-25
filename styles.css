@@ -5778,6 +5778,11 @@ main::after {
   width: 34px;
   height: auto;
   transform: translateY(1px);
+  transition: opacity 180ms ease;
+}
+
+.site-footer__credit:hover img {
+  opacity: 0.82;
 }
 
 .site-footer__bottom div {
@@ -10371,5 +10376,305 @@ main::after {
     min-height: 54px;
     margin-top: 18px;
     font-size: 0.95rem;
+  }
+}
+
+/* Mannheim local section (homepage) */
+.mannheim-local {
+  width: 100%;
+  padding: 72px 0 80px;
+  background: var(--panel);
+}
+
+.mannheim-local__inner,
+.mannheim-local__districts {
+  width: min(1320px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.mannheim-local__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.62fr);
+  gap: 64px;
+  align-items: end;
+}
+
+.mannheim-local .eyebrow {
+  font-size: 0.72rem;
+}
+
+.mannheim-local h2 {
+  margin-bottom: 22px;
+  font-size: clamp(2.25rem, 3.35vw, 3.55rem);
+  line-height: 0.96;
+  letter-spacing: 0;
+}
+
+.mannheim-local h2 span {
+  color: var(--yellow-dark);
+}
+
+.mannheim-local__intro p:not(.eyebrow) {
+  max-width: 620px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.mannheim-local__facts {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+}
+
+.mannheim-local__facts div {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 16px;
+  padding: 18px 22px;
+  border-top: 1px solid var(--line);
+}
+
+.mannheim-local__facts div:first-child {
+  border-top: 0;
+}
+
+.mannheim-local__facts dt {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.mannheim-local__facts dd {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.mannheim-local__facts dd strong {
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.mannheim-local__facts dd a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mannheim-local__districts {
+  margin-top: 48px;
+}
+
+.mannheim-local__districts h3 {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+}
+
+.mannheim-local__districts ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mannheim-local__districts li a {
+  display: grid;
+  gap: 4px;
+  height: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.mannheim-local__districts li a:hover,
+.mannheim-local__districts li a:focus-visible {
+  border-color: var(--yellow);
+  transform: translateY(-2px);
+}
+
+.mannheim-local__districts li strong {
+  font-size: 1rem;
+}
+
+.mannheim-local__districts li span {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.mannheim-local__districts p {
+  max-width: 860px;
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.mannheim-local__districts p a {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+@media (max-width: 1024px) {
+  .mannheim-local__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .mannheim-local__districts ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .mannheim-local {
+    padding: 48px 0 56px;
+  }
+
+  .mannheim-local__inner,
+  .mannheim-local__districts {
+    width: calc(100% - 32px);
+  }
+
+  .mannheim-local h2 {
+    font-size: clamp(2rem, 9vw, 2.32rem);
+    line-height: 1.02;
+  }
+
+  .mannheim-local__facts div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 16px 18px;
+  }
+
+  .mannheim-local__districts ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mannheim-local__districts li a {
+    transition: none;
+  }
+
+  .mannheim-local__districts li a:hover {
+    transform: none;
+  }
+}
+
+/* District pages: long names on the yellow road sign (e.g. "Rheinau & Seckenheim") */
+.city-hero .lc-ort__city--long {
+  font-size: clamp(2.5rem, 4.4vw, 4.1rem);
+  line-height: 1;
+}
+
+@media (max-width: 620px) {
+  .city-hero .lc-ort__city--long {
+    font-size: clamp(1.9rem, 8.6vw, 2.5rem);
+  }
+}
+
+/* District pages: longer headings ("in Rheinau und Seckenheim?") need room above the price cards */
+.district-page .pricing-section h2 {
+  white-space: normal;
+}
+
+.district-page .pricing-section--table .pricing-section__header {
+  margin-bottom: 56px;
+}
+
+@media (max-width: 620px) {
+  .district-page .pricing-section--table .pricing-section__header {
+    margin-bottom: 36px;
+  }
+}
+
+/* Footer: "Standorte" (cities + Mannheim districts) gets two columns */
+@media (min-width: 1100px) {
+  .site-footer__inner:has(.site-footer__nav a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    grid-template-columns: minmax(250px, 0.55fr) minmax(0, 1.45fr);
+  }
+
+  .site-footer__nav:has(> div a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 621px) and (max-width: 1099px) {
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 621px) {
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    display: block;
+    column-gap: 32px;
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    columns: 2;
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) > h3 {
+    column-span: all;
+    margin-bottom: 16px;
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) > a,
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) > span {
+    display: block;
+    margin-bottom: 11px;
+    break-inside: avoid;
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) > ul {
+    margin-top: 0;
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) li {
+    break-inside: avoid;
+  }
+}
+
+@media (min-width: 621px) and (max-width: 1099px) {
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    columns: 3;
+  }
+}
+
+@media (min-width: 621px) {
+  .site-footer__nav:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) ul {
+    padding-left: 18px;
+  }
+}
+
+@media (min-width: 621px) and (max-width: 1099px) {
+  .site-footer__nav:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-footer__nav > div:has(a[href="/umzug-mannheim-waldhof-sandhofen/"]) {
+    order: 3;
   }
 }

@@ -398,7 +398,7 @@ function footerHtml() {
         <p>© 2026 Herkules Umzüge &amp; Transporte e.K.</p>
         <a class="site-footer__credit" href="https://nuell-agentur.com/" target="_blank" rel="noopener noreferrer">
           <span>Site made by</span>
-          <img src="/assets/null-logo.png" alt="nüll.com" />
+          <img src="/assets/null-logo-light.png" alt="nüll.com" />
         </a>
         <div>
           <a href="/#kontakt">Angebot anfragen</a>
