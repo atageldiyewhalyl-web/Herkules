@@ -174,3 +174,20 @@ Nächste Kandidaten (nicht geschrieben):
 - Möbel einlagern Frankfurt — braucht Kundenfakten (eigenes Lager? Preise?)
 - Umzug Darmstadt – Frankfurt (Route-Spoke aus Cluster-Strategie, fehlt noch)
 - Nach Frankfurt ziehen: Stadtteil-Wahl aus Umzugssicht — Überschneidung mit Stadtteilseiten prüfen
+
+
+---
+## Run 2026-11-24 — GSC + Keyword Planner (DE volumes)
+
+| Slug | primary_kw (vol DE/mo) | intent | status |
+|---|---|---|---|
+| umzug-ins-pflegeheim | umzug ins pflegeheim (170) + umzugszuschuss pflegekasse (320), ummelden pflegeheim (320), checkliste pdf (260) | informational → Seniorenumzug | written:2026-11-24, published:2026-11-25 (blog/<slug>/, rg template; 3 inbound links each) |
+| umzugsangebote-vergleichen | umzugsunternehmen vergleichen (320) + kostenvoranschlag umzug (210), umzug preisvergleich (170) | commercial | written:2026-11-24, published:2026-11-25 (blog/<slug>/, rg template; 3 inbound links each) |
+| moebel-einlagern-kosten | möbel einlagern kosten (880) | commercial | published:2026-11-25 — Herkules storage details still unconfirmed (see package notes) |
+
+Backlog (next):
+- **Büroumzug Checkliste / Firmenumzug planen** — büroumzug/firmenumzug checkliste 50+50/mo; GSC büroumzug* ≈1.600 impr. but /bueroumzuege/ only at pos 17–37. score 7.
+- **Umzug Berlin–Mannheim (Fernumzug)** — GSC 239+199 impr. at pos 50–70. Only if client confirms long-distance moves. score 6 (blocked: client fact).
+- "Wer haftet bei Umzugsschäden" — partly covered inside umzugsangebote-vergleichen now; skip unless a separate SERP gap shows.
+
+- 2026-11-25: site-wide fix — rating 4,8/48 → 4,7/38 (visible + schema) and 1-Zimmer 350–550 € → 440–600 € on 51 pages. NOT changed (frozen Ads pages, need approval): umzug-mannheim.html, umzug-frankfurt.html.

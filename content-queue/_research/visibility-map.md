@@ -1,5 +1,16 @@
 # Visibility Map — Herkules Umzüge & Transporte e.K.
 
+## Refresh 2026-11-24 (read this first)
+- **Data now available:** Google Search Console (sc-domain:umzuege-herkules.de, via the null-client-reports service account) and **Google Ads Keyword Planner** (nüll MCC 7015973713, Basic access; city-level geo returns only the 10/mo bucket → use Germany geo 2276 for volumes). Herkules' own Ads account (Löwenstark) is NOT reachable.
+- **Rating on Google Maps (Mannheim): 4,7 from 38 reviews** — not 4,8.
+- **Money terms (GSC, 24.08–22.11.2026):** "umzugsunternehmen mannheim" 1.984 impr. pos 11,4; "umzugsfirma mannheim" 1.341 pos 9,6 (homepage ranks, slid from ~5 in Aug to ~14 in Nov); "umzug mannheim" 1.229 pos 11,7.
+- **Biggest non-brand clusters:** seniorenumzug* ≈3.000 impr. (pos 13–14, /seniorenumzuege/), büroumzug* ≈1.600 (büroumzug 775 at pos 37), halteverbot* ≈1.200, sperrmüll* ≈730 (Frankfurt post), umzugshelfer* ≈670.
+- **Unserved demand seen in GSC:** "umzug berlin mannheim" 239 impr. pos 53, "umzugsfirma berlin" 199 pos 69 → long-distance intent, but the site makes no Fernumzug claims → needs client confirmation before any post.
+- **Keyword Planner (DE/month):** möbel einlagern kosten 880; umzugsunternehmen vergleichen 320; umzugszuschuss pflegekasse 320; "…ummelden wenn sie ins pflegeheim kommt" 320; umzug ins pflegeheim checkliste pdf 260; antrag zuschuss umzug pflegekasse 260; kostenvoranschlag umzug 210; umzug ins pflegeheim 170; umzug preisvergleich 170; seniorenumzug kosten 90; büroumzug/firmenumzug checkliste 50 each.
+- 7 Mannheim district pages rebuilt 2026-11-24 (city-hub design) — Käfertal had been "discovered, not indexed".
+
+---
+
 - **date**: 2026-07-10
 - **data sources**: Firecrawl live SERPs (2026-07-10). DataForSEO MCP not
   available in this session → no search volumes (all `vol: n/a`). GSC not
