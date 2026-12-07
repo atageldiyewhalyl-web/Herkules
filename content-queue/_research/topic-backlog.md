@@ -191,3 +191,14 @@ Backlog (next):
 - "Wer haftet bei Umzugsschäden" — partly covered inside umzugsangebote-vergleichen now; skip unless a separate SERP gap shows.
 
 - 2026-11-25: site-wide fix — rating 4,8/48 → 4,7/38 (visible + schema) and 1-Zimmer 350–550 € → 440–600 € on 51 pages. NOT changed (frozen Ads pages, need approval): umzug-mannheim.html, umzug-frankfurt.html.
+
+---
+## Run 2026-12-07 — SEO pass (branch seo/2026-12-07, not pushed)
+
+| Slug | primary_kw (evidence) | intent | status |
+|---|---|---|---|
+| moebeltransport-mannheim | möbeltransport mannheim (GSC 3 mo: 57+10 impr.; möbelspedition mannheim 56, möbelpacker mannheim 67 — all on / at pos 10–13, 0 clicks) | transactional | written+implemented:2026-12-07 (rg template, reused images; inbound from /, /stundenpreise/, umzugshelfer-mannheim-stundenpreise, moebel-einlagern-kosten) |
+
+Same run: homepage retitled for "umzugsfirma mannheim" (GSC: / ranks for it, pos ~19) + new Mannheim planning section and 6 FAQs; Heidelberg, Ludwigshafen, Schwetzingen location pages got CTR titles, answer boxes, local sections; CTR titles/answers on sperrmuell-frankfurt-umzug, umzugskosten-heidelberg, moebel-einlagern-kosten; contextual links to the 4 non-indexed URLs (umzugskosten-mannheim, seniorenumzug-frankfurt, seniorenumzug-mannheim, sonderurlaub-umzug).
+Still frozen (Ads landing pages, need approval): umzug-mannheim.html, umzug-frankfurt.html.
+Open inconsistencies spotted, not changed: /stundenpreise/ says "Keine Mindestpauschalen" next to "Mindestbuchung 4 Stunden"; umzugsfirma-viernheim.html (meta + hero + table) and the frozen umzug-mannheim.html still say "ab (ca.) 350 €" for Kleintransporte/Einzelmöbel, below the 4-hour minimum of 440 €.
