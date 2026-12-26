@@ -475,3 +475,56 @@
 @media (prefers-reduced-motion: reduce) {
   .city-hub .related-card { transition: none; }
 }
+
+/* ── Mannheim: district photo cards ────────────────────────── */
+.hub-districts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+.hub-district {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2px solid var(--hub-line);
+  border-radius: var(--hub-radius);
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+}
+.hub-district:first-child { grid-column: span 2; }
+.hub-district:hover, .hub-district:focus-visible { border-color: var(--ink); box-shadow: 0 0 0 4px var(--yellow); }
+.hub-district img { display: block; width: 100%; height: 190px; object-fit: cover; }
+.hub-district__body { display: flex; flex: 1; flex-direction: column; gap: 8px; padding: 18px 20px 20px; }
+.hub-district__name { font-family: var(--display); font-size: 1.6rem; font-weight: 800; line-height: 1.05; }
+.hub-district__tip { color: var(--text); font-size: 0.95rem; line-height: 1.5; }
+.hub-district__link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+.city-hub .hub-districts__more { max-width: 860px; margin: 24px 0 0; color: var(--text); line-height: 1.6; }
+.city-hub .hub-districts__more a,
+.city-hub .hub-tips .city-local-grid a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+.city-hub .hub-tips .city-local-grid span { font-size: 1.1rem; white-space: nowrap; }
+
+@media (max-width: 1080px) {
+  .hub-districts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .hub-districts { grid-template-columns: 1fr; gap: 12px; margin-top: 22px; }
+  .hub-district:first-child { grid-column: auto; }
+  .hub-district:not(:first-child) { flex-direction: row; }
+  .hub-district:not(:first-child) img { flex: 0 0 34%; width: 34%; height: auto; min-height: 150px; }
+  .hub-district__body { padding: 14px 16px; }
+  .hub-district__name { font-size: 1.4rem; }
+}
