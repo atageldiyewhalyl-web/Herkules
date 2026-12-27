@@ -47,7 +47,7 @@
     <header class="site-header">
       <nav class="nav" aria-label="Hauptnavigation">
         <a class="brand" href="/" aria-label="Herkules Startseite">
-          <img src="/assets/herkules-logo-nav.png" width="420" height="199" alt="Herkules Umzüge &amp; Transporte e.K." />
+          <img src="/assets/opt/herkules-logo-nav.webp" width="420" height="199" alt="Herkules Umzüge &amp; Transporte e.K." />
         </a>
         <div class="nav__links" aria-label="Navigation">
           <a href="/ueber-uns/">Über uns</a>
@@ -231,19 +231,19 @@
               <p class="lt-review__stars" aria-hidden="true">★★★★★</p>
               <h3>Meisterhaft vollbracht</h3>
               <p>Zuverlässig vom ersten Kontakt bis zum Umzugstag. Sehr ordentlich, nichts kaputtgegangen und das Preis-Leistungs-Verhältnis absolut fair.</p>
-              <div class="lt-review__author"><img src="/assets/avatar-js.png" width="1024" height="1024" alt="J.S Avatar" /><span><strong>J.S</strong>Google Bewertung</span></div>
+              <div class="lt-review__author"><img loading="lazy" src="/assets/opt/avatar-js-144.webp" width="1024" height="1024" alt="J.S Avatar" /><span><strong>J.S</strong>Google Bewertung</span></div>
             </article>
             <article class="lt-review">
               <p class="lt-review__stars" aria-hidden="true">★★★★★</p>
               <h3>Wieder überzeugend</h3>
               <p>Mittlerweile unser zweiter Umzug mit Herkules. Schnell, professionell, souverän und lösungsorientiert. Uneingeschränkt empfehlenswert.</p>
-              <div class="lt-review__author"><img src="/assets/avatar-pascal.png" width="1024" height="1024" alt="Pascal Piepers Avatar" /><span><strong>Pascal Piepers</strong>Google Bewertung</span></div>
+              <div class="lt-review__author"><img loading="lazy" src="/assets/opt/avatar-pascal-144.webp" width="1024" height="1024" alt="Pascal Piepers Avatar" /><span><strong>Pascal Piepers</strong>Google Bewertung</span></div>
             </article>
             <article class="lt-review">
               <p class="lt-review__stars" aria-hidden="true">★★★★★</p>
               <h3>Auf die Minute pünktlich</h3>
               <p>Super professionell, freundlich und preislich unschlagbar. Nach etwa 2,5 Stunden war alles erledigt. Beim nächsten Umzug wieder.</p>
-              <div class="lt-review__author"><img src="/assets/avatar-leon.png" width="1024" height="1024" alt="Leon Beck Avatar" /><span><strong>Leon Beck</strong>Google Bewertung</span></div>
+              <div class="lt-review__author"><img loading="lazy" src="/assets/opt/avatar-leon-144.webp" width="1024" height="1024" alt="Leon Beck Avatar" /><span><strong>Leon Beck</strong>Google Bewertung</span></div>
             </article>
           </div>
         </div>
@@ -313,7 +313,7 @@
     </nav>
 
     <footer class="site-footer" aria-labelledby="footer-title">
-      <img
+      <img loading="lazy"
         class="site-footer__background"
         src="/assets/new-footer-2-transparent.webp" width="1672" height="941"
         alt=""
@@ -324,7 +324,7 @@
       <div class="site-footer__inner">
         <div class="site-footer__brand">
           <a href="/" aria-label="Herkules Startseite">
-            <img src="/assets/herkules-logo-nav.png" width="420" height="199" alt="Herkules Umzüge & Transporte e.K." />
+            <img loading="lazy" src="/assets/opt/herkules-logo-nav.webp" width="420" height="199" alt="Herkules Umzüge & Transporte e.K." />
           </a>
           <p>
             Professionelle Umzüge für Privat und Gewerbe in Mannheim,
@@ -368,7 +368,7 @@
         <p>© 2026 Herkules Umzüge & Transporte e.K.</p>
         <a class="site-footer__credit" href="https://nuell-agentur.com/" target="_blank" rel="noopener noreferrer">
           <span>Site made by</span>
-          <img src="/assets/null-logo-light.png" width="360" height="138" alt="nüll.com" />
+          <img loading="lazy" src="/assets/null-logo-light.png" width="360" height="138" alt="nüll.com" />
         </a>
         <div>
           <a href="#kontakt">Angebot anfragen</a>
@@ -472,10 +472,23 @@
 
           track.style.transform = `translate3d(${offset}px, 0, 0)`;
           offset += direction * speed;
-          requestAnimationFrame(moveCard);
+          running = onScreen;
+          if (running) requestAnimationFrame(moveCard);
         };
 
+        // Only animate while the row is on or near the screen.
+        let onScreen = !("IntersectionObserver" in window);
+        let running = true;
         moveCard();
+        if (!onScreen) {
+          new IntersectionObserver((entries) => {
+            onScreen = entries[entries.length - 1].isIntersecting;
+            if (onScreen && !running) {
+              running = true;
+              requestAnimationFrame(moveCard);
+            }
+          }, { rootMargin: "300px 0px" }).observe(marquee);
+        }
       });
 
       const hoursInput = document.querySelector("#moving-hours");
